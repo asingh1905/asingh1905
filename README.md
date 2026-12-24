@@ -1,43 +1,73 @@
+<div align="center">
+
 # Anshuman Singh
 
-**Computer Science Student · Assam University, Silchar**  
-Python · Automation · Data Analysis · Machine Learning
+**Student at Assam University, Silchar**
 
-## About Me
+Python · Data Analysis · Forecasting · Exploring AI/ML
 
-I enjoy building practical software and data-driven tools — from Windows automation scripts to interactive analytics dashboards and time-series forecasting experiments.
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)](https://numpy.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)](https://plotly.com/)
+[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
 
-- Studying at **Assam University, Silchar**
-- Interested in **Python automation, data analysis, machine learning, and renewable-energy analytics**
-- Open to collaborating on Python and data-science projects
-
-## Featured Projects
-
-| Project | What it does | Tech |
-|---|---|---|
-| [AUS WiFi AutoLogin](https://github.com/asingh1905/aus-wifi-autologin) | Automates login to the Assam University Silchar "CAMPUS CONNECT AUS" WiFi portal via Selenium (Brave + optional Firefox variants) with Windows Task Scheduler integration | Python, Selenium |
-| [Wind Energy Feasibility Dashboard](https://github.com/asingh1905/Wind-Energy-Feasibility-Dashboard-) | Streamlit dashboard for wind-energy analytics: exploratory plots, resource classification, multi-city comparison, exports, and SARIMA-based forecasting | Streamlit, Pandas, Plotly, NumPy, Statsmodels |
-| [Secure Password Manager](https://github.com/asingh1905/Password_Manager) | Desktop password generator and local credential manager with strength meter, search, clipboard copy, and ttkbootstrap UI | Python, Tkinter, ttkbootstrap, Pandas |
-
-## Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-![Statsmodels](https://img.shields.io/badge/Statsmodels-4B8BBE?style=flat-square)
-![Tkinter](https://img.shields.io/badge/Tkinter-FFD43B?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-## What I'm Exploring
-
-- Time-series forecasting with SARIMA and weather datasets
-- Python automation for everyday desktop and network workflows
-- Data visualization and interactive decision-support dashboards
+</div>
 
 ---
 
-Find my repositories on [GitHub](https://github.com/asingh1905).
+## About
+
+I'm a student at Assam University, Silchar. Most of my projects so far are in Python: small automation scripts, desktop tools, and data-focused dashboards. I'm currently building my fundamentals in AI and machine learning — data preparation, model evaluation, and time-series forecasting — and applying those ideas in personal projects as I learn.
+
+I try to keep project descriptions honest: some of these are learning projects or demos, and I've noted that where it applies.
+
+## Areas I'm exploring
+
+| Area | What it means in practice |
+|---|---|
+| **AI/ML fundamentals** | Learning core concepts and workflows: cleaning data, trying baseline models, and checking results instead of guessing |
+| **Data analysis & visualization** | Exploring datasets with Pandas and NumPy, and plotting them with Plotly and Streamlit |
+| **Time-series forecasting** | Using statistical approaches such as SARIMA for wind-energy projections |
+| **Automation** | Selenium browser automation and small Python utilities for everyday tasks |
+
+## Projects
+
+### [Wind Energy Feasibility Dashboard](https://github.com/asingh1905/Wind-Energy-Feasibility-Dashboard-)
+A Streamlit dashboard for exploring wind data across locations. It covers data summaries, time-series and seasonal plots, wind-rose charts, resource classification, multi-city comparisons, and CSV/Excel/JSON export. The forecasting page is built around a SARIMA workflow with confidence bands; it's an exploratory/feasibility tool rather than a production forecasting service.
+
+`Python` `Streamlit` `Pandas` `NumPy` `Plotly` `Statsmodels`
+
+### [The Brown SMP Website](https://github.com/asingh1905/brown-smp-website)
+Website I built for a Minecraft survival server I share with friends. It includes a server hub, live players and claims board, whitelist application flow, rules and command guide, and a Photo Frame Studio page. The public repository has a sanitized front-end and a small sample-data demo server; the real backend and deployment setup are kept private.
+
+`HTML` `CSS` `JavaScript` `Node.js`
+
+### [AUS WiFi AutoLogin](https://github.com/asingh1905/aus-wifi-autologin)
+Python automation for logging into Assam University Silchar's "CAMPUS CONNECT AUS" WiFi portal with Selenium. It has Brave/ChromeDriver and Firefox/GeckoDriver variants and can be started from Windows Task Scheduler when the WiFi connects.
+
+`Python` `Selenium`
+
+### [Password Manager](https://github.com/asingh1905/Password_Manager)
+A small Tkinter/ttkbootstrap desktop app for generating passwords and saving or searching credentials in a local CSV file. It's an early learning project — not an audited or encrypted password vault.
+
+`Python` `Tkinter` `ttkbootstrap` `Pandas`
+
+## Toolbox
+
+`Python` · `Pandas` · `NumPy` · `Streamlit` · `Plotly` · `Statsmodels` · `Selenium` · `Tkinter` · `Git` · `GitHub`
+
+## Currently learning
+
+- Machine learning basics: data preprocessing, baseline models, and evaluation
+- Time-series analysis and forecasting
+- Writing clearer READMEs, tests, and documentation for small projects
+
+---
+
+<div align="center">
+
+More repositories on [GitHub](https://github.com/asingh1905)
+
+</div>
