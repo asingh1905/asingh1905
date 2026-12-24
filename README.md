@@ -4,7 +4,7 @@
 
 **Student at Assam University, Silchar**
 
-Python · Data Analysis · Forecasting · Exploring AI/ML
+Python · EDA · Statistics · Learning Machine Learning
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
@@ -17,57 +17,64 @@ Python · Data Analysis · Forecasting · Exploring AI/ML
 
 ---
 
-## About
+## Hi, I'm Anshuman
 
-I'm a student at Assam University, Silchar. Most of my projects so far are in Python: small automation scripts, desktop tools, and data-focused dashboards. I'm currently building my fundamentals in AI and machine learning — data preparation, model evaluation, and time-series forecasting — and applying those ideas in personal projects as I learn.
+I'm a student at Assam University, Silchar. I enjoy the part of data work that comes before a model: figuring out what a dataset actually contains, cleaning it without losing meaning, exploring distributions and relationships, checking results with statistics, and explaining limits clearly.
 
-I try to keep project descriptions honest: some of these are learning projects or demos, and I've noted that where it applies.
+I've spent a lot of time on **exploratory data analysis (EDA) and statistics** with Python, and I'm **currently learning machine learning models and how to evaluate them properly**. I'm early in that ML journey and I try to keep my repositories honest about what they are: working learning projects with clear READMEs, tests where they make sense, and no exaggerated claims.
 
-## Areas I'm exploring
+## What I'm focusing on right now
 
-| Area | What it means in practice |
-|---|---|
-| **AI/ML fundamentals** | Learning core concepts and workflows: cleaning data, trying baseline models, and checking results instead of guessing |
-| **Data analysis & visualization** | Exploring datasets with Pandas and NumPy, and plotting them with Plotly and Streamlit |
-| **Time-series forecasting** | Using statistical approaches such as SARIMA for wind-energy projections |
-| **Automation** | Selenium browser automation and small Python utilities for everyday tasks |
+| Area | Where I am |
+| --- | --- |
+| **EDA & data cleaning** | Loading, validating and exploring structured datasets with pandas and NumPy — missing values, duplicates, distributions, seasonal patterns, and clear visual summaries with Plotly and Streamlit. |
+| **Statistics** | Descriptive statistics, correlations, distributions, and time-series basics. I care about showing uncertainty and error metrics instead of presenting one number as certainty. |
+| **Machine learning (in progress)** | Learning supervised models, train/validation/test discipline, baseline comparisons and evaluation metrics with scikit-learn. I don't have a finished ML product yet — that is my next step. |
+| **Python engineering** | Writing small tools with clear modules, input validation, security basics and tests — Selenium automation, Tkinter desktop apps, cryptography, and Node.js websites. |
 
 ## Projects
 
-### [Wind Energy Feasibility Dashboard](https://github.com/asingh1905/Wind-Energy-Feasibility-Dashboard-)
-A Streamlit dashboard for exploring wind data across locations. It covers data summaries, time-series and seasonal plots, wind-rose charts, resource classification, multi-city comparisons, and CSV/Excel/JSON export. The forecasting page is built around a SARIMA workflow with confidence bands; it's an exploratory/feasibility tool rather than a production forecasting service.
+### [Wind Energy Feasibility Dashboard](https://github.com/asingh1905/Wind-Energy-Feasibility-Dashboard-) · [Live app](https://windenergy.streamlit.app/)
+An end-to-end data project built on **521,057 daily observations across 127 Indian locations** from NASA POWER (2014–2025). I validated and cleaned the dataset, explored seasonal and location patterns, built interactive charts, corrected the earlier turbine power-curve and energy calculations, and added genuine SARIMA forecasting with a 12-month holdout evaluation (MAE, RMSE, MAPE, AIC/BIC and confidence intervals).
 
-`Python` `Streamlit` `Pandas` `NumPy` `Plotly` `Statsmodels`
+It's a screening and learning dashboard, not a bankable wind assessment or a production forecast. The repo includes tests, a documented UI/UX audit and an honest limitations section.
 
-### [The Brown SMP Website](https://github.com/asingh1905/brown-smp-website)
-Website I built for a Minecraft survival server I share with friends. It includes a server hub, live players and claims board, whitelist application flow, rules and command guide, and a Photo Frame Studio page. The public repository has a sanitized front-end and a small sample-data demo server; the real backend and deployment setup are kept private.
+`Python` `pandas` `NumPy` `Plotly` `Streamlit` `statsmodels` `EDA` `Statistics` `SARIMA`
 
-`HTML` `CSS` `JavaScript` `Node.js`
+### [The Brown SMP Website](https://github.com/asingh1905/brown-smp-website) · [Live site](https://brownsmp.duckdns.org/)
+A community website I built for a Minecraft survival server I share with friends. The public repository is a sanitized demo with server-rendered pages, a live players board, whitelist status/application flow, rules and guides, a REST API, and a tested shared logic module. The real backend, database, admin tooling and deployment configuration are intentionally kept private.
 
-### [AUS WiFi AutoLogin](https://github.com/asingh1905/aus-wifi-autologin)
-Python automation for logging into Assam University Silchar's "CAMPUS CONNECT AUS" WiFi portal with Selenium. It has Brave/ChromeDriver and Firefox/GeckoDriver variants and can be started from Windows Task Scheduler when the WiFi connects.
+`JavaScript` `Node.js` `HTML/CSS` `Server-side rendering` `REST APIs` `Tests`
 
-`Python` `Selenium`
+### [Local Password Vault](https://github.com/asingh1905/Password_Manager)
+A Python/Tkinter desktop app that I rebuilt from a plaintext-CSV learning prototype into an encrypted local vault: master-password unlock, PBKDF2-HMAC-SHA256 key derivation, Fernet encryption, a `secrets`-based password generator, searchable entries, and 15 unit tests. It is a learning project and has not been security-audited; the README is clear about its limits.
 
-### [Password Manager](https://github.com/asingh1905/Password_Manager)
-A small Tkinter/ttkbootstrap desktop app for generating passwords and saving or searching credentials in a local CSV file. It's an early learning project — not an audited or encrypted password vault.
+`Python` `Tkinter/ttkbootstrap` `cryptography` `Security basics` `Unit tests`
 
-`Python` `Tkinter` `ttkbootstrap` `Pandas`
+### [AUS Wi-Fi AutoLogin](https://github.com/asingh1905/aus-wifi-autologin)
+Automation for Assam University Silchar's "CAMPUS CONNECT AUS" Wi-Fi portal using Selenium. I refactored the duplicate scripts into a shared core with environment-based credentials, SSID/internet/portal checks, configurable retries, Brave/Chrome and Firefox launchers, and 16 unit tests that use fake HTTP and WebDriver objects instead of touching the live portal.
 
-## Toolbox
+`Python` `Selenium` `Automation` `Testing`
 
-`Python` · `Pandas` · `NumPy` · `Streamlit` · `Plotly` · `Statsmodels` · `Selenium` · `Tkinter` · `Git` · `GitHub`
+## Tools I actually use
 
-## Currently learning
+`Python` · `pandas` · `NumPy` · `Plotly` · `Streamlit` · `statsmodels` · `scikit-learn (learning)` · `Selenium` · `Tkinter / ttkbootstrap` · `cryptography` · `JavaScript / Node.js` · `Git` · `GitHub`
 
-- Machine learning basics: data preprocessing, baseline models, and evaluation
-- Time-series analysis and forecasting
-- Writing clearer READMEs, tests, and documentation for small projects
+## What I'm learning next
 
----
+- Machine learning fundamentals with scikit-learn: baselines, train/validation splits, overfitting/underfitting, and proper evaluation.
+- Building a small end-to-end ML project on tabular data — including EDA, baseline models, error analysis and an honest write-up of what worked and what didn't.
+- Writing clearer READMEs and tests so someone else can actually run and understand my projects.
 
-<div align="center">
+## How I work
 
-More repositories on [GitHub](https://github.com/asingh1905)
+- I prefer honest results and visible limitations over impressive-looking claims.
+- I test data calculations and core logic where possible, and label learning projects as learning projects.
+- I keep secrets out of repositories and document assumptions clearly.
 
-</div>
+## Connect
+
+- GitHub: [@asingh1905](https://github.com/asingh1905)
+- LinkedIn: [linkedin.com/in/asingh1905](https://www.linkedin.com/in/asingh1905/)
+
+Thanks for stopping by.
