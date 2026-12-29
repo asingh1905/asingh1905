@@ -2,7 +2,7 @@
 
 # Anshuman Singh
 
-**Computer Science / Data Student at Assam University, Silchar**
+**Computer Science student at Assam University, Silchar**
 
 Self-Hosted Full-Stack Engineering · Data Analysis & Statistics · Security-Minded Systems
 
